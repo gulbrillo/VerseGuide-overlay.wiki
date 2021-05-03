@@ -57,3 +57,8 @@ Notice that the first time the installer launches your app, your app will see a 
 this breaks the app. add graceful error.
 
 client\node_modules\wql-process-monitor\lib\processMonitor.cjs
+
+### ERR_SOCKET_DGRAM_NOT_RUNNING
+
+at healthCheck dgram.js:888:11 
+at Socket.close dgram.js:710:3
