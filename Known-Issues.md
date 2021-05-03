@@ -49,3 +49,5 @@ inline bool createProcess(const std::wstring& path, const std::wstring& argument
 ### handle --squirrel-firstrun (make sure the app does not update on first run)
 
 see https://github.com/electron/windows-installer#handling-squirrel-events
+
+Notice that the first time the installer launches your app, your app will see a --squirrel-firstrun flag. This allows you to do things like showing up a splash screen or presenting a settings UI. Another thing to be aware of is that, since the app is spawned by squirrel and squirrel acquires a file lock during installation, you won't be able to successfully check for app updates till a few seconds later when squirrel releases the lock.
