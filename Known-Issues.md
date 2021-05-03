@@ -51,3 +51,9 @@ inline bool createProcess(const std::wstring& path, const std::wstring& argument
 see https://github.com/electron/windows-installer#handling-squirrel-events
 
 Notice that the first time the installer launches your app, your app will see a --squirrel-firstrun flag. This allows you to do things like showing up a splash screen or presenting a settings UI. Another thing to be aware of is that, since the app is spawned by squirrel and squirrel acquires a file lock during installation, you won't be able to successfully check for app updates till a few seconds later when squirrel releases the lock.
+
+### Process monitor may throw `ERR_WQL_QUERY_FAILED`
+
+this breaks the app. add graceful error.
+
+client\node_modules\wql-process-monitor\lib\processMonitor.cjs
