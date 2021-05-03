@@ -45,3 +45,7 @@ inline bool createProcess(const std::wstring& path, const std::wstring& argument
     return ret == TRUE;
 }
 ```
+
+### handle --squirrel-firstrun (make sure the app does not update on first run)
+
+see https://github.com/electron/windows-installer#handling-squirrel-events
