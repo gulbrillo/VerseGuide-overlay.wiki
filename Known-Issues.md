@@ -64,3 +64,7 @@ at healthCheck dgram.js:888:11
 at Socket.close dgram.js:710:3
 
 (maybe related to `Error: Operation timed out`)
+
+### Mouse always moves left
+
+when overlay is active and mouse is intercepted
