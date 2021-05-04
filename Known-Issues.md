@@ -1,3 +1,6 @@
+### Mouse drags to the left when overlay is active
+mouse interception seems to be translated to left movement
+
 ### A JavaScript error occured in the main process
 ```
 Uncaught Exception:
