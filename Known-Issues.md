@@ -11,6 +11,8 @@ Error [ERR_SOCKET_DGRAM_NOT_RUNNING]: Not running
 at processTicksAndRejections (internal/process/task_queues.js:83:21)
 ```
 
+this is Socket.close() on in ntp module (line 24)
+
 ### .dll is in use when Star Citizen is running even when overlay app is terminated
 
 this might break updates
