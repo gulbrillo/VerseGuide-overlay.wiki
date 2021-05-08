@@ -13,6 +13,14 @@ at processTicksAndRejections (internal/process/task_queues.js:83:21)
 
 this is Socket.close() on in ntp module (line 24)
 
+also github api. all internet access fails during sleep mode
+```
+[9356:0508/042856.773:WARNING:dns_config_service_win.cc(692)] Failed to read DnsConfig.
+[23508:0508/042856.785:WARNING:dns_config_service_win.cc(692)] Failed to read DnsConfig.
+[23508:0508/150547.494:INFO:CONSOLE(777)] "Error: getaddrinfo ENOTFOUND api.github.com", source: file:///C:/Users/Simon/Documents/Web/verseguide.electron/verseguide-overlay/client/dist/index/index.html (777)
+[23508:0508/150548.753:WARNING:dns_config_service_win.cc(692)] Failed to read DnsConfig.
+[9356:0508/150548.756:WARNING:dns_config_service_win.cc(692)] Failed to read DnsConfig.
+```
 ### .dll is in use when Star Citizen is running even when overlay app is terminated
 
 this might break updates
