@@ -1,3 +1,10 @@
+### Stop process listener
+```
+[20324:0508/151517.614:ERROR:crashpad_client_win.cc(808)] not connected
+Renderer process crashed - see https://www.electronjs.org/docs/tutorial/application-debugging for potential debugging information.
+```
+needs a try catch
+
 ### Mouse drags to the left when overlay is active
 mouse interception seems to be translated to left movement
 
