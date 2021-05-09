@@ -1,6 +1,4 @@
-# VerseGuide Overlay
-
-## Installation
+# Installation
 
 We offer two ways to use the VerseGuide Overlay:
 
@@ -13,7 +11,7 @@ The zip archive (`VerseGuide-win32-x64-X.X.X.zip`) contains all files necessary 
 
 The installer (`VerseGuide-X.X.X.Setup.exe`) does install the app into your Windows user folder and creates a Desktop shortcut in your Start Menu. This version of the app does come with an auto-update feature. You can right-click the Start Menu shortcut in order to remove the installation. 
 
-## Warning Messages
+# Warning Messages
 
 The VerseGuide Overlay is open source and digitally signed to verify its source along with code integrity. However, we are a small developer team unknown to anti-virus software. Hence you might see warnings that the VerseGuide Overlay might be harmful to your PC. We can assure you it is not. But please only use software from developers you trust. If that's not us, that's okay.
 
