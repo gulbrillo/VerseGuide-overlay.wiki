@@ -1,0 +1,1 @@
+[Download VerseGuide](https://github.com/gulbrillo/VerseGuide-overlay/releases/latest)
