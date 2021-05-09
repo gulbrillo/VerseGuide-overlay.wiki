@@ -1,5 +1,3 @@
-## Download VerseGuide
+## [Download VerseGuide](https://github.com/gulbrillo/VerseGuide-overlay/releases/latest)
 
-[latest version](https://github.com/gulbrillo/VerseGuide-overlay/releases/latest)
-
-[version history](https://github.com/gulbrillo/VerseGuide-overlay/releases)
+## [VerseGuide Homepage](https://verseguide.com)
