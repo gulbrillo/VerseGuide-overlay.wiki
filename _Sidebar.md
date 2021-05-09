@@ -5,4 +5,4 @@ latest version of the VerseGuide overlay
 use our tools outside of Star Citizen
 
 ## [Discord Server](https://discord.gg/Pge9zckdbk)
-join our community and meet the developers
+join our community, meet the developers
