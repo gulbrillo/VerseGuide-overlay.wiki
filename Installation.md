@@ -3,7 +3,7 @@
 - portable archive (.zip)
 - installer (.exe)
 
-### Both can be downloaded at https://github.com/gulbrillo/VerseGuide-overlay/releases/latest
+### Both can be [downloaded here](https://github.com/gulbrillo/VerseGuide-overlay/releases/latest).
 
 The zip archive (`VerseGuide-win32-x64-X.X.X.zip`) contains all files necessary for the the overlay. Just unpack it into a folder of your choice and run `VerseGuide.exe`. This is not an installer and does not create any Desktop shortcuts. In order to remove the app, just delete the folder.
 
