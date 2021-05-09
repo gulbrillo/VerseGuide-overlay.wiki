@@ -2,8 +2,8 @@
 
 ### We offer two ways to use the VerseGuide Overlay:
 
-- **portable archive** (.zip)
-- **installer** (.exe)
+- portable archive (.zip)
+- installer (.exe)
 
 ### Both can be downloaded at https://github.com/gulbrillo/VerseGuide-overlay/releases/latest
 
