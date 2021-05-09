@@ -1,3 +1,5 @@
+# VerseGuide Overlay
+
 ## Installation
 
 We offer two ways to use the VerseGuide Overlay:
