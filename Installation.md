@@ -1,3 +1,5 @@
+# CURRENTLY BROKEN (Easy Anti-Cheat)
+
 ### We offer two ways to use the VerseGuide Overlay:
 
 - portable archive (.zip)
